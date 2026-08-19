@@ -1,0 +1,613 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    overflow-x: hidden;
+    background-color: #081b29;
+}
+
+/* ================= HEADER / NAVBAR ================= */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.foto {
+    max-width: 30px;
+    border-radius: 50px;
+    margin-top: 3px;
+    border: 1.4px solid white;
+}
+
+.logo {
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 7px;
+}
+
+nav a {
+    font-size: 18.4px;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: monospace;
+    margin-left: 37px;
+    transition: .3s;
+}
+
+nav a:hover, nav a.active {
+    color: yellow;
+}
+
+/* ================= SECTION UMUM ================= */
+section {
+    padding: 100px 10% 80px;
+    position: relative;
+}
+
+/* ================= 1. HOME SECTION ================= */
+#home {
+    background-color: #081b29;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    font-family: monospace;
+    padding: 120px 10% 80px;
+    position: relative;
+}
+
+.home-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.content-home {
+    max-width: 550px;
+    z-index: 2;
+}
+
+.content-home h1 {
+    color: white;
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 2px 3px 6px black;
+}
+
+.content-home h3 {
+    color: #00abf0;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 12px;
+    text-shadow: 2px 3px 6px black;
+}
+
+.content-home p {
+    font-size: 16px;
+    color: white;
+    line-height: 1.5;
+    text-shadow: 2px 3px 6px black;
+}
+
+.btn-box {
+    display: flex;
+    margin: 25px 0 35px;
+    height: 50px;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn-box a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 100%;
+    background: transparent;
+    border: 2px solid #00abf0;
+    border-radius: 8px;
+    font-size: 18px;
+    color: #00abf0;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 2px 3px 6px black;
+    transition: .3s;
+}
+
+.btn-box a:hover {
+    background-color: #0079c4;
+    color: aliceblue;
+}
+
+.btn-box img {
+    height: 100%;
+    background-color: transparent;
+    border-radius: 8px;
+    border: 2px solid #00abf0;
+    box-shadow: 2px 3px 6px black;
+    padding: 8px;
+    object-fit: contain;
+}
+
+.home-icon {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.home-icon img:hover {
+    transform: scale(1.15);
+    transition: 0.2s ease-in-out;
+}
+
+#fb, #dc, #tt, #x {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 30px;
+    border: 2px solid white;
+    box-shadow: 2px 3px 6px black;
+}
+
+#ins {
+    width: 42.5px;
+    height: 42.5px;
+    object-fit: contain;
+    border-radius: 30px;
+    border: 2px solid white;
+    box-shadow: 2px 3px 6px black;
+}
+
+.home-img-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+#gambarY {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* ================= 2. ABOUT SECTION ================= */
+#about {
+    background-color: #152435;
+    min-height: 100vh;
+    padding: 100px 10% 80px;
+}
+
+.title-about {
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    font-weight: 900;
+    text-shadow: 2px 3px 6px black;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 50px;
+}
+
+.about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-img {
+    flex-shrink: 0;
+}
+
+.about-img img {
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #eee;
+    display: block;
+}
+
+.about-table {
+    flex-grow: 1;
+}
+
+.about-table table {
+    width: 100%;
+    font-size: 20px;
+    color: #eee;
+    text-shadow: 2px 3px 6px black;
+    border-collapse: collapse;
+}
+
+.about-table table tr {
+    line-height: 2.2;
+}
+
+.about-table table th {
+    text-align: left;
+    white-space: nowrap;
+    padding-right: 15px;
+    font-weight: 600;
+    vertical-align: top;
+}
+
+.about-table table td {
+    text-align: left;
+    vertical-align: top;
+}
+
+/* ================= 3. PENDIDIKAN SECTION ================= */
+#pendidikan {
+    background-color: #081b29;
+    color: white;
+    padding: 100px 10% 80px;
+}
+
+.title-pendidikan {
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    font-weight: 900;
+    text-shadow: 2px 3px 6px black;
+    margin-bottom: 60px;
+}
+
+.pendidikan-container {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.row-pendidikan {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.sekolah {
+    flex: 1;
+    opacity: 0;
+    transform: translateX(100px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.sekolah.sekolah-left {
+    transform: translateX(-100px);
+}
+
+.sekolah.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.sekolah h2 {
+    font-size: 25px;
+    text-shadow: 2px 3px 6px black;
+    margin-bottom: 6px;
+}
+
+.sekolah h4 {
+    margin-bottom: 12px;
+    text-shadow: 2px 3px 6px black;
+    color: #00abf0;
+}
+
+.sekolah img {
+    max-width: 100%;
+    width: 450px;
+    border-radius: 7px;
+    border: 1px solid white;
+    box-shadow: 2px 3px 6px black;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.sekolah p {
+    max-width: 460px;
+    font-size: 15px;
+    line-height: 1.5;
+    text-shadow: 2px 3px 6px black;
+}
+
+.logo-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-box img {
+    border-radius: 12px;
+    box-shadow: 2px 3px 6px black;
+    object-fit: contain;
+    border: none;
+}
+
+.logo-tk img {
+    width: 320px;
+    background-color: white;
+    padding: 15px 40px;
+}
+
+.logo-sd img {
+    width: 320px;
+    background-color: white;
+    padding: 15px 30px;
+}
+
+.logo-smp img {
+    width: 360px;
+    background-color: yellow;
+    padding: 12px 30px;
+}
+
+.logo-smk img {
+    width: 360px;
+    background-color: white;
+    padding: 15px 40px;
+}
+
+/* ================= 4. PROJECT SECTION ================= */
+#project {
+    background-color: #152435;
+    padding: 100px 8% 80px;
+}
+
+.title-project {
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    font-weight: 900;
+    text-shadow: 2px 3px 6px black;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.sub-project {
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 15px;
+    margin-bottom: 50px;
+    font-size: 22px;
+}
+
+.projek {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.c, .af, .aa, .web {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.p {
+    width: 460px;
+    min-height: 380px;
+    background-color: rgb(79, 75, 75);
+    border-radius: 8px;
+    box-shadow: 2px 3px 6px black;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    transform: translateX(100px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.p:nth-of-type(odd) {
+    transform: translateX(-100px);
+}
+
+.p.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.p img {
+    width: 100%;
+    max-width: 420px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.p h2 {
+    text-align: center;
+    font-family: sans-serif;
+    color: #00abf0;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.p p {
+    text-align: center;
+    margin: 5px 10px;
+    color: white;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* ================= 5. FOOTER / CONTACT ================= */
+#contact {
+    background-color: #242525;
+    padding: 30px 10%;
+    text-align: center;
+}
+
+#contact p {
+    text-align: center;
+    color: #eee;
+    font-size: 16px;
+}
+
+.ct {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 14px;
+}
+
+#wa {
+    width: 32px;
+    height: 32px;
+    background-color: rgb(32, 249, 32);
+    border: 2px solid white;
+    border-radius: 30px;
+    object-fit: contain;
+    padding: 2px;
+}
+
+#e {
+    width: 32px;
+    height: 32px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background-color: white;
+    margin-left: 20px;
+    object-fit: contain;
+    padding: 2px;
+}
+
+.ct img {
+    transition: 0.2s ease-in-out;
+}
+
+.ct img:hover {
+    transform: scale(1.15);
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 992px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 20px;
+        font-size: 16px;
+    }
+
+    .home-container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .btn-box {
+        justify-content: center;
+    }
+
+    .home-icon {
+        justify-content: center;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-table table tr {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 12px;
+        line-height: 1.4;
+    }
+
+    .about-table table th {
+        text-align: center;
+    }
+
+    .about-table table td {
+        text-align: center;
+    }
+
+    .row-pendidikan {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .row-pendidikan.sd, .row-pendidikan.smk {
+        flex-direction: column-reverse;
+    }
+
+    .sekolah p {
+        margin: 0 auto;
+    }
+
+    .sekolah img {
+        margin: 0 auto 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    header {
+        padding: 15px 4%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 14px;
+    }
+
+    .content-home h1 {
+        font-size: 38px;
+    }
+
+    .content-home h3 {
+        font-size: 24px;
+    }
+
+    .title-about, .title-pendidikan, .title-project {
+        font-size: 30px;
+    }
+
+    .sub-project {
+        font-size: 18px;
+    }
+
+    .p {
+        width: 100%;
+        min-height: auto;
+    }
+}
